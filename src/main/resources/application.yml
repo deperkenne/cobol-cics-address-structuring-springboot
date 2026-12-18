@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: legacy-mainframe-project
+  main:
+    web-application-type: none
+
+address:
+  # AUTO si score >= seuil, sinon REVISION
+  auto-threshold: 80
+  # API CICS qui lit l'ancien VSAM
+  cics-url: http://204.90.115.200:4590/customers
+  page-size: 100
+  output-dir: out
