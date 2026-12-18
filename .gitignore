@@ -23,7 +23,7 @@ target/
 *.iws
 *.iml
 *.ipr
-
+Claude.md
 ### NetBeans ###
 /nbproject/private/
 /nbbuild/
